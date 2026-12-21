@@ -24,7 +24,7 @@ Dokumen yang berisi kebutuhan fungsional dan nonfungsional sistem PhishGuard.
 
 ## UI & UX
 
-[🔗 Buka rancangan UI & UX PhishGuard di Figma](./Final/UI%20%26%20UX)
+[🔗 Buka rancangan UI & UX PhishGuard di Figma](https://www.figma.com/design/2OKu66iG7axqR7Zn8Ao0Jk/Project-PhishGuard?node-id=11-331&t=qtVhGHhNR10inIdt-1)
 
 ## Use Case Diagram
 
